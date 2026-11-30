@@ -71,6 +71,10 @@ const TECH_RADAR: DefaultTheme.SidebarItem[] = [
     collapsed: false,
     items: [
       {
+        text: "11-30 · OpenCode Mobile, Nuitka & Java Trust",
+        link: "/tech-radar/2026-11-30",
+      },
+      {
         text: "11-29 · Firefox MCP, OTel Metrics & Hera",
         link: "/tech-radar/2026-11-29",
       },
