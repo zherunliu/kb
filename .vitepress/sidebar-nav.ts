@@ -67,8 +67,18 @@ const GENERAL: DefaultTheme.NavItemWithLink[] = [
 const TECH_RADAR: DefaultTheme.SidebarItem[] = [
   { text: "Overview", link: "/tech-radar/" },
   {
-    text: "November 2026",
+    text: "December 2026",
     collapsed: false,
+    items: [
+      {
+        text: "12-01 · Hy3D, Daily Images & Multicloud Assessment",
+        link: "/tech-radar/2026-12-01",
+      },
+    ],
+  },
+  {
+    text: "November 2026",
+    collapsed: true,
     items: [
       {
         text: "11-30 · OpenCode Mobile, Nuitka & Java Trust",
