@@ -71,6 +71,10 @@ const TECH_RADAR: DefaultTheme.SidebarItem[] = [
     collapsed: false,
     items: [
       {
+        text: "12-02 · Credential Daemon, Aerial Sense & BehaviorPilot",
+        link: "/tech-radar/2026-12-02",
+      },
+      {
         text: "12-01 · Hy3D, Daily Images & Multicloud Assessment",
         link: "/tech-radar/2026-12-01",
       },
