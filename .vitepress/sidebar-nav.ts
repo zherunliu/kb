@@ -71,6 +71,10 @@ const TECH_RADAR: DefaultTheme.SidebarItem[] = [
     collapsed: false,
     items: [
       {
+        text: "12-03 · Docker VMM, Ergo & Protein Evolution",
+        link: "/tech-radar/2026-12-03",
+      },
+      {
         text: "12-02 · Credential Daemon, Aerial Sense & BehaviorPilot",
         link: "/tech-radar/2026-12-02",
       },
